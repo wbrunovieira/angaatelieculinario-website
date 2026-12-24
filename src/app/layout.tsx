@@ -33,6 +33,8 @@ export const metadata: Metadata = {
     description: site.description,
   },
   alternates: { canonical: "/" },
+  // Preview for a prospect (not sold yet): keep it out of search indexes. Remove when the site goes live.
+  robots: { index: false, follow: false },
 };
 
 export const viewport: Viewport = {
